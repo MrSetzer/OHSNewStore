@@ -1,0 +1,16 @@
+# Cyclone Sam starter key
+#
+# Paste a Claude API key (it starts with sk-ant-) on its own line below.
+# Mr. Setzer's first few Sam messages will then be answered by Claude, the
+# same AI that built this store. After that, Sam uses the free Google key
+# (if one is saved in Store settings) or his built-in offline mode.
+#
+# Get a key at https://console.anthropic.com (Settings > API Keys).
+# Tip: set a small monthly spend limit on that account, and delete the key
+# after the starter messages are used. Anyone who opens this file can see it.
+#
+# How many messages Claude answers:
+prompts: 3
+#
+# Key (paste below this line):
+

@@ -1,0 +1,13 @@
+{
+  "name": "ohs-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OHS Store: storefront and team dashboard. No dependencies.",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/e2e.js",
+    "reset-owner-code": "node tools/reset-owner-code.js"
+  }
+}
