@@ -1,0 +1,3 @@
+/* Self-hosted: Inter and Oswald (both SIL Open Font License), latin subsets. */
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/fonts/inter-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Oswald'; font-style: normal; font-weight: 500 700; font-display: swap; src: url('/fonts/oswald-latin.woff2') format('woff2'); }

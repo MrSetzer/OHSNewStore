@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>OHS Store · Team Dashboard</title>
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="/images/logo.png">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <div id="login" class="login" hidden>
+    <form class="login-card" id="login-form" autocomplete="off">
+      <img src="/images/logo.png" alt="" width="64" height="64">
+      <h1 id="login-title">Team Dashboard</h1>
+      <p id="login-sub">Type your code.</p>
+      <label class="field" id="setup-name" hidden><span>Your name</span><input name="name" maxlength="40" value="Mr. Setzer"></label>
+      <div class="code-boxes" id="code-boxes" role="group" aria-label="Code">
+        <input inputmode="numeric" aria-label="Digit 1"><input inputmode="numeric" aria-label="Digit 2"><input inputmode="numeric" aria-label="Digit 3"><input inputmode="numeric" aria-label="Digit 4">
+      </div>
+      <button class="btn btn--red btn--block" type="submit" id="login-btn">Sign in</button>
+      <p class="form-error" role="alert"></p>
+      <button class="link code-more" type="button" id="code-more">My code is longer than 4 digits</button>
+      <p class="login-help" id="login-help">No code yet? Ask Mr. Setzer to add you on the Team page.</p>
+      <a class="back" href="/">← Back to the store</a>
+    </form>
+  </div>
+
+  <div id="shell" class="shell" hidden>
+    <aside class="side" id="side">
+      <a class="side-brand" href="/" target="_blank" rel="noopener"><img src="/images/logo.png" alt="" width="36" height="36"><span><strong>OHS Store</strong><small>Team dashboard</small></span></a>
+      <nav class="side-nav" id="side-nav">
+        <a href="#overview" data-v="overview"><i class="ic ic-home"></i>Overview</a>
+        <a href="#orders" data-v="orders"><i class="ic ic-box"></i>Orders</a>
+        <a href="#approvals" data-v="approvals"><i class="ic ic-check"></i>Approvals<span class="pill" id="approvals-count" hidden></span></a>
+        <span class="side-label">Website</span>
+        <a href="#site" data-v="site"><i class="ic ic-web"></i>Edit the website</a>
+        <span class="side-label">Store</span>
+        <a href="#products" data-v="products"><i class="ic ic-shirt"></i>Products &amp; pricing</a>
+        <a href="#designs" data-v="designs"><i class="ic ic-art"></i>Designs</a>
+        <a href="#holiday" data-v="holiday"><i class="ic ic-star"></i>Holiday collection</a>
+        <a href="#settings" data-v="settings"><i class="ic ic-gear"></i>Store settings</a>
+        <span class="side-label">People</span>
+        <a href="#team" data-v="team" data-owner-only><i class="ic ic-team"></i>Team</a>
+        <a href="#activity" data-v="activity"><i class="ic ic-clock"></i>Activity</a>
+        <a href="#brain" data-v="brain" data-owner-only><i class="ic ic-brain"></i>Sam's brain</a>
+        <a href="#account" data-v="account"><i class="ic ic-user"></i>My account</a>
+      </nav>
+      <div class="side-foot">
+        <div class="me" id="me"></div>
+        <div class="store-state" id="store-state"></div>
+        <button class="btn btn--ghost btn--sm btn--block" id="logout">Sign out</button>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar"><button class="menu" id="menu" aria-label="Menu" aria-controls="side" aria-expanded="false">☰</button><h1 id="view-title">Overview</h1><a class="btn btn--outline btn--sm" href="/" target="_blank" rel="noopener">View store ↗</a></header>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/art.js"></script>
+  <script src="/js/storm.js"></script>
+  <script src="/admin/admin.js"></script>
+  <script src="/admin/sam.js"></script>
+</body>
+</html>

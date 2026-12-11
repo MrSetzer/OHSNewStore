@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OHS Store · Ottawa Cyclones</title>
+  <meta name="description" content="Custom Cyclones apparel from the Ottawa High School Store. Design it, preview it, order it.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="/images/logo.png">
+  <link rel="preload" href="/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/css/store.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <div class="announce" id="announce" hidden></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" aria-label="OHS Store home">
+        <img src="/images/logo.png" alt="" width="44" height="44">
+        <span><strong id="brand-name">OHS Store</strong><small>Ottawa Cyclones</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#/shop" data-route="shop">Shop</a>
+        <a href="#/designs" data-route="designs">Designs</a>
+        <a href="#/customize" data-route="customize">Customize</a>
+        <a href="#/holiday" data-route="holiday" id="nav-holiday">Holiday</a>
+        <a href="#/studio" data-route="studio">Design Studio</a>
+        <a href="#/track" data-route="track">Track Order</a>
+      </nav>
+      <a class="cart-btn" href="#/cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h13l-1.6 8.2a2 2 0 0 1-2 1.6H9.3a2 2 0 0 1-2-1.6L5.4 4H3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.3" fill="currentColor"/><circle cx="16.5" cy="20" r="1.3" fill="currentColor"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"><div class="loading"><span class="spinner"></span></div></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="brand brand--footer"><img src="/images/logo.png" alt="" width="40" height="40"><span><strong>OHS Store</strong><small>Ottawa High School</small></span></div>
+        <p class="muted" id="footer-tagline"></p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#/shop">All apparel</a><a href="#/customize">Customize</a><a href="#/holiday">Holiday collection</a><a href="#/studio">Design Studio</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#/track">Track an order</a><a href="#/help">Pickup &amp; payment</a><span id="footer-contact"></span>
+      </div>
+    </div>
+    <div class="wrap footer-base"><span>© <span id="year"></span> Ottawa High School · Go Cyclones!</span><a href="/admin/" class="owner-link">Owner sign in</a></div>
+  </footer>
+  <a class="cart-fab" id="cart-fab" href="#/cart" hidden><span class="cart-fab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 7h13l-1.6 8.2a2 2 0 0 1-2 1.6H9.3a2 2 0 0 1-2-1.6L5.4 4H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-fab-count>0</span></span>View cart <strong data-fab-total>$0</strong></a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/art.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/storm.js"></script>
+  <script src="/js/store.js"></script>
+</body>
+</html>
