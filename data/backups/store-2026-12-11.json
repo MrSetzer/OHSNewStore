@@ -1,0 +1,780 @@
+{
+ "version": 5,
+ "admin": null,
+ "settings": {
+  "storeName": "OHS Store",
+  "school": "Ottawa High School",
+  "tagline": "Custom Cyclones apparel, printed right here at Ottawa High School.",
+  "open": true,
+  "closedMessage": "The OHS Store is not taking orders right now. Check back soon!",
+  "contactEmail": "",
+  "pickupInfo": "Orders are picked up at school. Check the tracking page to see when yours is ready.",
+  "paymentInfo": "Pay when you pick up your order (cash or check payable to Ottawa High School).",
+  "sizeTip": "Recommended to size up.",
+  "accessoriesEnabled": true,
+  "designRequestsEnabled": true,
+  "about": "The OHS Store is run by the Ottawa High School graphic design class. Students design the artwork, run the press and pack every order, so each piece you buy is made in-house by Cyclones."
+ },
+ "announcements": [
+  {
+   "id": "welcome",
+   "text": "New: design your own Cyclones gear and preview it live before you order.",
+   "active": true
+  }
+ ],
+ "products": [
+  {
+   "id": "ss-tee",
+   "name": "Short Sleeve T-shirt",
+   "price": 1200,
+   "shape": "tee",
+   "active": true,
+   "popular": false,
+   "byo": false,
+   "photo": null,
+   "description": "The everyday classic. Soft, lightweight tee ready for any Cyclones design."
+  },
+  {
+   "id": "ls-tee",
+   "name": "Long Sleeve T-shirt",
+   "price": 1400,
+   "shape": "long",
+   "active": true,
+   "popular": false,
+   "byo": false,
+   "photo": null,
+   "description": "Full-length sleeves for cooler game nights and fall mornings."
+  },
+  {
+   "id": "crewneck",
+   "name": "Crewneck",
+   "price": 1800,
+   "shape": "crew",
+   "active": true,
+   "popular": false,
+   "byo": false,
+   "photo": null,
+   "description": "Cozy fleece crewneck sweatshirt with ribbed cuffs and hem."
+  },
+  {
+   "id": "hoodie",
+   "name": "Hoodie",
+   "price": 2200,
+   "shape": "hoodie",
+   "active": true,
+   "popular": true,
+   "byo": false,
+   "photo": null,
+   "description": "Our most popular piece: a warm pullover hoodie with a front pocket."
+  },
+  {
+   "id": "byo",
+   "name": "Bring Your Own Apparel",
+   "price": 0,
+   "shape": "tee",
+   "active": true,
+   "popular": false,
+   "byo": true,
+   "photo": null,
+   "description": "Bring your own shirt and pay for the print only. Blend or polyester material is best. Designs on 100% cotton are less vibrant."
+  }
+ ],
+ "sizes": [
+  {
+   "name": "XS",
+   "upcharge": 0,
+   "active": true
+  },
+  {
+   "name": "S",
+   "upcharge": 0,
+   "active": true
+  },
+  {
+   "name": "M",
+   "upcharge": 0,
+   "active": true
+  },
+  {
+   "name": "L",
+   "upcharge": 0,
+   "active": true
+  },
+  {
+   "name": "XL",
+   "upcharge": 0,
+   "active": true
+  },
+  {
+   "name": "XXL",
+   "upcharge": 0,
+   "active": true
+  },
+  {
+   "name": "XXXL",
+   "upcharge": 0,
+   "active": true
+  },
+  {
+   "name": "XXXXL",
+   "upcharge": 0,
+   "active": true
+  }
+ ],
+ "colors": [
+  {
+   "id": "white",
+   "name": "White",
+   "hex": "#ffffff",
+   "special": false,
+   "active": true
+  },
+  {
+   "id": "red",
+   "name": "Red",
+   "hex": "#c8102e",
+   "special": false,
+   "active": true
+  },
+  {
+   "id": "black",
+   "name": "Black",
+   "hex": "#111111",
+   "special": false,
+   "active": true
+  }
+ ],
+ "prints": [
+  {
+   "id": "chest",
+   "name": "Chest Patch",
+   "dims": "3x3",
+   "price": 200,
+   "front": "chest",
+   "back": false,
+   "active": true
+  },
+  {
+   "id": "front",
+   "name": "Shirt Front",
+   "dims": "14x14",
+   "price": 300,
+   "front": "full",
+   "back": false,
+   "active": true
+  },
+  {
+   "id": "back",
+   "name": "Shirt Back",
+   "dims": "14x14",
+   "price": 300,
+   "front": null,
+   "back": true,
+   "active": true
+  },
+  {
+   "id": "chest-back",
+   "name": "Chest Patch + Shirt Back",
+   "dims": "3x3 and 14x14",
+   "price": 500,
+   "front": "chest",
+   "back": true,
+   "active": true
+  },
+  {
+   "id": "front-back",
+   "name": "Shirt Front + Shirt Back",
+   "dims": "14x14 and 14x14",
+   "price": 600,
+   "front": "full",
+   "back": true,
+   "active": true
+  }
+ ],
+ "designs": [
+  {
+   "id": "cyclones-1",
+   "name": "Cyclones 1",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclones-1.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclones-2",
+   "name": "Cyclones 2",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclones-2.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-3",
+   "name": "Cyclone 3",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclone-3.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-4",
+   "name": "Cyclone 4",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclone-4.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclones-seniors",
+   "name": "Cyclonessssss seniors",
+   "front": false,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclones-seniors.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-sam-1",
+   "name": "Cyclone Sam 1",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclone-sam-1.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-sam-2",
+   "name": "Cyclone Sam 2",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclone-sam-2.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-sam-3",
+   "name": "Cyclone Sam 3",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclone-sam-3.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-sam-4",
+   "name": "Cyclone Sam 4",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclone-sam-4.webp",
+   "note": ""
+  },
+  {
+   "id": "sam-shield-1",
+   "name": "Sam Shield 1",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/sam-shield-1.webp",
+   "note": "Rebuilt from a low-resolution screenshot; replace with the original artwork file."
+  },
+  {
+   "id": "sam-shield-2",
+   "name": "Sam Shield 2",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/sam-shield-2.webp",
+   "note": "Rebuilt from a low-resolution screenshot; replace with the original artwork file."
+  },
+  {
+   "id": "cyclones-tornado",
+   "name": "Cyclones Tornado",
+   "front": false,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclones-tornado.webp",
+   "note": ""
+  },
+  {
+   "id": "ottawa-circle",
+   "name": "Ottawa Circle",
+   "front": false,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/ottawa-circle.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-country-football",
+   "name": "Cyclone Country Football",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/cyclone-country-football.webp",
+   "note": ""
+  },
+  {
+   "id": "set-the-storm-loose",
+   "name": "Set the Storm Loose",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/set-the-storm-loose.webp",
+   "note": ""
+  },
+  {
+   "id": "run-with-the-storm",
+   "name": "Run with the Storm",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/run-with-the-storm.webp",
+   "note": ""
+  },
+  {
+   "id": "storm-warning",
+   "name": "Storm Warning",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/storm-warning.webp",
+   "note": ""
+  },
+  {
+   "id": "fast-break-storm",
+   "name": "Fast Break Storm",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/fast-break-storm.webp",
+   "note": ""
+  },
+  {
+   "id": "own-the-paint",
+   "name": "Own the Paint",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/own-the-paint.webp",
+   "note": ""
+  },
+  {
+   "id": "chase-the-wind",
+   "name": "Chase the Wind",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/chase-the-wind.webp",
+   "note": ""
+  },
+  {
+   "id": "eye-of-the-storm",
+   "name": "Finish in the Eye of the Storm",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/eye-of-the-storm.webp",
+   "note": ""
+  },
+  {
+   "id": "sleigh-the-season",
+   "name": "Sleigh the Season",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/sleigh-the-season.webp",
+   "note": ""
+  },
+  {
+   "id": "merry-christmas-cyclone-country",
+   "name": "Merry Christmas from Cyclone Country",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/merry-christmas-cyclone-country.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclones-arch-tornado",
+   "name": "Cyclones Arch Tornado",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "classic",
+   "image": "/images/designs/cyclones-arch-tornado.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "cyclone-basketball-team",
+   "name": "Cyclone Basketball Team",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/cyclone-basketball-team.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "ottawa-cyclones-basketball",
+   "name": "Ottawa Cyclones Basketball",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/ottawa-cyclones-basketball.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "game-day",
+   "name": "Game Day",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/game-day.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "ottawa-track-wings",
+   "name": "Ottawa Track Wings",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/ottawa-track-wings.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "track-and-field",
+   "name": "Track & Field",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/track-and-field.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "cyclones-cross-country",
+   "name": "Cyclones Cross Country",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/cyclones-cross-country.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "cyclones-holiday-script",
+   "name": "Cyclones Holiday Script",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/cyclones-holiday-script.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "merry-cyclones",
+   "name": "Merry Cyclones",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/merry-cyclones.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "santa-tornado",
+   "name": "Santa Tornado",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/santa-tornado.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "cyclones-tree",
+   "name": "Cyclones Tree",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/cyclones-tree.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "tornado-ornament",
+   "name": "Tornado Ornament",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/tornado-ornament.webp",
+   "note": "Cut from a design sheet (about 350 px). Upload the full-size original for printing."
+  },
+  {
+   "id": "no-easy-buckets",
+   "name": "No Easy Buckets",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/no-easy-buckets.webp",
+   "note": ""
+  },
+  {
+   "id": "beyond-the-arc",
+   "name": "Beyond the Arc",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/beyond-the-arc.webp",
+   "note": ""
+  },
+  {
+   "id": "the-sixth-man",
+   "name": "The Sixth Man",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/the-sixth-man.webp",
+   "note": ""
+  },
+  {
+   "id": "throw-squad",
+   "name": "Throw Squad",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "sports",
+   "image": "/images/designs/throw-squad.webp",
+   "note": ""
+  },
+  {
+   "id": "hoops-and-holly",
+   "name": "Hoops & Holly",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/hoops-and-holly.webp",
+   "note": ""
+  },
+  {
+   "id": "cyclone-express",
+   "name": "Cyclone Express",
+   "front": true,
+   "back": true,
+   "active": true,
+   "group": "holiday",
+   "image": "/images/designs/cyclone-express.webp",
+   "note": ""
+  }
+ ],
+ "holiday": {
+  "enabled": true,
+  "title": "Holiday Collection",
+  "subtitle": "Cyclones gear wrapped and ready for the holidays. Limited run, printed in-house.",
+  "orderBy": "",
+  "items": [
+   {
+    "id": "holiday-sam-hoodie",
+    "kind": "apparel",
+    "name": "Cyclone Sam Holiday Hoodie",
+    "productId": "hoodie",
+    "printId": "front-back",
+    "front": "cyclone-sam-2",
+    "back": "cyclones-tornado",
+    "price": null,
+    "active": true,
+    "description": "Cyclone Sam on the front, the Cyclones Tornado across the back."
+   },
+   {
+    "id": "holiday-shield-crew",
+    "kind": "apparel",
+    "name": "Sam Shield Fireside Crewneck",
+    "productId": "crewneck",
+    "printId": "front",
+    "front": "sam-shield-2",
+    "back": null,
+    "price": null,
+    "active": true,
+    "description": "The classic Sam Shield on a cozy crewneck."
+   },
+   {
+    "id": "holiday-circle-long",
+    "kind": "apparel",
+    "name": "Ottawa Circle Long Sleeve",
+    "productId": "ls-tee",
+    "printId": "chest-back",
+    "front": "cyclone-3",
+    "back": "ottawa-circle",
+    "price": null,
+    "active": true,
+    "description": "Cyclone 3 chest patch with the Ottawa Circle on the back."
+   },
+   {
+    "id": "holiday-sam-ornament",
+    "kind": "merch",
+    "name": "Cyclone Sam Ornament",
+    "shape": "ornament",
+    "design": "cyclone-sam-2",
+    "hex": "#ffffff",
+    "price": 800,
+    "personalize": true,
+    "personalizeLabel": "Name or year for the back",
+    "active": true,
+    "photo": null,
+    "description": "A glossy round ornament with Cyclone Sam on the front. Add a name or year on the back."
+   },
+   {
+    "id": "holiday-shield-mug",
+    "kind": "merch",
+    "name": "Sam Shield Mug",
+    "shape": "mug",
+    "design": "sam-shield-2",
+    "hex": "#ffffff",
+    "price": 1200,
+    "personalize": true,
+    "personalizeLabel": "Name to print under the shield",
+    "active": true,
+    "photo": null,
+    "description": "Ceramic mug with the Sam Shield. Great for teachers, coaches and alumni."
+   },
+   {
+    "id": "holiday-circle-tote",
+    "kind": "merch",
+    "name": "Ottawa Circle Tote",
+    "shape": "tote",
+    "design": "ottawa-circle",
+    "hex": "#ffffff",
+    "price": 1500,
+    "personalize": false,
+    "personalizeLabel": "",
+    "active": true,
+    "photo": null,
+    "description": "Natural canvas tote with the Ottawa Circle script."
+   },
+   {
+    "id": "holiday-cyclones-print",
+    "kind": "merch",
+    "name": "Cyclones Framed Print",
+    "shape": "poster",
+    "design": "cyclones-2",
+    "hex": "#ffffff",
+    "price": 2000,
+    "personalize": false,
+    "personalizeLabel": "",
+    "active": false,
+    "photo": null,
+    "description": "Gallery-style framed print of the Cyclones mark."
+   }
+  ]
+ },
+ "site": {
+  "hero": {
+   "eyebrow": "",
+   "line1": "Wear",
+   "line2": "the",
+   "accent": "storm.",
+   "button": "Start customizing",
+   "front": "cyclone-sam-1",
+   "back": "cyclones-tornado",
+   "chest": "sam-shield-2",
+   "showFacts": true
+  },
+  "blocks": [
+   {
+    "id": "paths",
+    "on": true,
+    "title": "",
+    "sub": ""
+   },
+   {
+    "id": "recent",
+    "on": true,
+    "title": "",
+    "sub": ""
+   },
+   {
+    "id": "marquee",
+    "on": true,
+    "title": "",
+    "sub": ""
+   },
+   {
+    "id": "lineup",
+    "on": true,
+    "title": "Pick your blank",
+    "sub": "Every piece is printed to order with the Cyclones artwork you choose. Hover a card to see the back."
+   },
+   {
+    "id": "about",
+    "on": true,
+    "title": "Designed, printed and packed by students.",
+    "sub": ""
+   },
+   {
+    "id": "designs",
+    "on": true,
+    "title": "Cyclones designs",
+    "sub": "Original Cyclones marks from the OHS graphic design class. Tap one to try it on a hoodie."
+   },
+   {
+    "id": "studio",
+    "on": true,
+    "title": "Have an idea? We design it.",
+    "sub": "The OHS Store is a working graphic design studio. Bring a sketch, a photo or just a sentence and get a quote."
+   },
+   {
+    "id": "holiday",
+    "on": true,
+    "title": "",
+    "sub": ""
+   },
+   {
+    "id": "how",
+    "on": true,
+    "title": "From idea to pickup",
+    "sub": ""
+   }
+  ],
+  "featured": [],
+  "updatedBy": null,
+  "updatedAt": null
+ },
+ "orders": [],
+ "requests": []
+}
